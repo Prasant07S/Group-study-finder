@@ -36,17 +36,18 @@ if ($count >= $group['max_members']) {
     echo "<script>alert('Group is full!'); window.location='find-groups.php';</script>";
     exit();
 }
-
 // Add as member
-$sql = "INSERT INTO group_members (group_id, user_id, role) VALUES ($group_id, $user_id, 'member')";
-if (mysqli_query($conn, $sql)) {
-    // Update group status if full
-    $new_count = $count + 1;
-    if ($new_count >= $group['max_members']) {
-        mysqli_query($conn, "UPDATE study_groups SET status = 'full' WHERE id = $group_id");
+    $sql = "INSERT INTO group_members (group_id, user_id, role) VALUES ($group_id, $user_id, 'member')";
+    if (mysqli_query($conn, $sql)) {
+        // Update group status if full
+        $new_count = $count + 1;
+        if ($new_count >= $group['max_members']) {
+            mysqli_query($conn, "UPDATE study_groups SET status = 'full' WHERE id = $group_id");
+        }
+        header("Location: group-details.php?id=$group_id");
+        exit();
+    } else {
+        header("Location: find-groups.php");
+        exit();
     }
-    echo "<script>alert('✅ Successfully joined the group!'); window.location='group-details.php?id=$group_id';</script>";
-} else {
-    echo "<script>alert('❌ Error joining group!'); window.location='find-groups.php';</script>";
-}
 ?>

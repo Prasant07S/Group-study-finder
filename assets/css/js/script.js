@@ -28,7 +28,7 @@ document.querySelectorAll('form').forEach(form => {
         const btn = this.querySelector('button[type="submit"]');
         if (btn) {
             btn.disabled = true;
-            btn.textContent = '⏳ Processing...';
+            btn.textContent = 'Processing...';
         }
     });
 });

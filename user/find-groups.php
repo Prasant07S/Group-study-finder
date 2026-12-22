@@ -45,7 +45,7 @@ $subjects = mysqli_query($conn, "SELECT * FROM subjects ORDER BY subject_name");
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder</a>
+            <a href="../index.php" class="logo"> Group Study Finder</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="find-groups.php">Find Groups</a></li>
@@ -56,12 +56,12 @@ $subjects = mysqli_query($conn, "SELECT * FROM subjects ORDER BY subject_name");
     </nav>
 
     <div class="dashboard-container">
-        <h2 style="color: #2c3e50; margin-bottom: 20px;">🔍 Find Your Study Group</h2>
+        <h2 style="color: #2c3e50; margin-bottom: 20px;"> Find Your Study Group</h2>
 
         <form method="GET" class="search-bar">
-            <input type="text" name="search" placeholder="🔎 Search by name or description..." value="<?= htmlspecialchars($search) ?>">
+            <input type="text" name="search" placeholder=" Search by name or description..." value="<?= htmlspecialchars($search) ?>">
             <select name="subject">
-                <option value="">📚 All Subjects</option>
+                <option value=""> All Subjects</option>
                 <?php 
                 mysqli_data_seek($subjects, 0);
                 while($s = mysqli_fetch_assoc($subjects)) { ?>
@@ -71,7 +71,7 @@ $subjects = mysqli_query($conn, "SELECT * FROM subjects ORDER BY subject_name");
                 <?php } ?>
             </select>
             <select name="type">
-                <option value="">🌐 All Types</option>
+                <option value=""> All Types</option>
                 <option value="online" <?= $type_filter == 'online' ? 'selected' : '' ?>>Online</option>
                 <option value="offline" <?= $type_filter == 'offline' ? 'selected' : '' ?>>Offline</option>
             </select>
@@ -81,7 +81,7 @@ $subjects = mysqli_query($conn, "SELECT * FROM subjects ORDER BY subject_name");
 
         <?php if (mysqli_num_rows($result) == 0): ?>
             <div class="form-box" style="text-align: center;">
-                <h3>😔 No groups found!</h3>
+                <h3>No groups found!</h3>
                 <p>Try different keywords or <a href="create-group.php">create a new group</a>.</p>
             </div>
         <?php else: ?>
@@ -94,11 +94,11 @@ $subjects = mysqli_query($conn, "SELECT * FROM subjects ORDER BY subject_name");
                 ?>
                     <div class="group-card">
                         <h3><?= htmlspecialchars($g['group_name']) ?></h3>
-                        <p class="group-info">📘 <strong>Subject:</strong> <?= htmlspecialchars($g['subject_name']) ?></p>
-                        <p class="group-info">📍 <strong>Location:</strong> <?= htmlspecialchars($g['location']) ?></p>
-                        <p class="group-info">👥 <strong>Members:</strong> <?= $g['member_count'] ?> / <?= $g['max_members'] ?></p>
-                        <p class="group-info">👤 <strong>Created by:</strong> <?= htmlspecialchars($g['creator_name']) ?></p>
-                        <p class="group-info">📝 <?= htmlspecialchars(substr($g['description'], 0, 100)) ?>...</p>
+                        <p class="group-info"> <strong>Subject:</strong> <?= htmlspecialchars($g['subject_name']) ?></p>
+                        <p class="group-info"> <strong>Location:</strong> <?= htmlspecialchars($g['location']) ?></p>
+                        <p class="group-info"> <strong>Members:</strong> <?= $g['member_count'] ?> / <?= $g['max_members'] ?></p>
+                        <p class="group-info"> <strong>Created by:</strong> <?= htmlspecialchars($g['creator_name']) ?></p>
+                        <p class="group-info"> <?= htmlspecialchars(substr($g['description'], 0, 100)) ?>...</p>
                         <div style="margin-top: 10px;">
                             <span class="badge badge-<?= $g['study_type'] ?>"><?= ucfirst($g['study_type']) ?></span>
                             <span class="badge <?= $is_full ? 'badge-full' : 'badge-open' ?>"><?= $is_full ? 'Full' : 'Open' ?></span>

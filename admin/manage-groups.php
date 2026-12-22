@@ -9,7 +9,6 @@ if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'admin') {
 // Delete group
 if (isset($_GET['delete'])) {
     $id = intval($_GET['delete']);
-    // Clean related rows first (safe even with FK CASCADE)
     mysqli_query($conn, "DELETE FROM reviews WHERE group_id = $id");
     mysqli_query($conn, "DELETE FROM study_sessions WHERE group_id = $id");
     mysqli_query($conn, "DELETE FROM group_members WHERE group_id = $id");
@@ -18,7 +17,6 @@ if (isset($_GET['delete'])) {
     exit();
 }
 
-// Toggle status
 if (isset($_GET['toggle'])) {
     $id = intval($_GET['toggle']);
     $g = mysqli_fetch_assoc(mysqli_query($conn, "SELECT status FROM study_groups WHERE id = $id"));
@@ -46,7 +44,7 @@ $groups = mysqli_query($conn, "SELECT g.*, s.subject_name, u.name as creator_nam
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder (Admin)</a>
+            <a href="../index.php" class="logo">Group Study Finder (Admin)</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="manage-users.php">Users</a></li>
@@ -57,7 +55,7 @@ $groups = mysqli_query($conn, "SELECT g.*, s.subject_name, u.name as creator_nam
     </nav>
 
     <div class="dashboard-container">
-        <h2 style="color: #2c3e50; margin-bottom: 20px;">📚 Manage Study Groups</h2>
+        <h2 style="color: #2c3e50; margin-bottom: 20px;">Manage Study Groups</h2>
 
         <table class="data-table">
             <thead>

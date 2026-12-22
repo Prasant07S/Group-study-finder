@@ -20,10 +20,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $sql = "UPDATE users SET name='$name', semester=$semester, phone='$phone', bio='$bio' WHERE id=$user_id";
     if (mysqli_query($conn, $sql)) {
         $_SESSION['name'] = $name;
-        $success = "✅ Profile updated successfully!";
+        $success = " Profile updated successfully!";
         $user = mysqli_fetch_assoc(mysqli_query($conn, "SELECT * FROM users WHERE id = $user_id"));
     } else {
-        $error = "❌ Error updating profile!";
+        $error = " Error updating profile!";
     }
 }
 ?>
@@ -38,7 +38,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder</a>
+            <a href="../index.php" class="logo"> Group Study Finder</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="profile.php">Profile</a></li>
@@ -49,7 +49,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     <div class="dashboard-container">
         <div class="form-box" style="max-width: 600px;">
-            <h2>✏️ Edit Profile</h2>
+            <h2> Edit Profile</h2>
             
             <form method="POST">
                 <input type="text" name="name" value="<?= htmlspecialchars($user['name']) ?>" required>
@@ -61,7 +61,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <input type="text" name="phone" value="<?= htmlspecialchars($user['phone'] ?? '') ?>" placeholder="Phone Number">
                 <textarea name="bio" placeholder="Bio" rows="4"><?= htmlspecialchars($user['bio'] ?? '') ?></textarea>
 
-                <button type="submit">💾 Save Changes</button>
+                <button type="submit"> Save Changes</button>
             </form>
 
             <?php if($success) echo "<p class='success-msg'>$success</p>"; ?>

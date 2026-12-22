@@ -25,7 +25,7 @@ $closed_groups = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_groups
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder (Admin)</a>
+            <a href="../index.php" class="logo">Group Study Finder (Admin)</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="manage-users.php">Users</a></li>
@@ -38,7 +38,7 @@ $closed_groups = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_groups
 
     <div class="dashboard-container">
         <div class="welcome-banner">
-            <h1>👨‍💼 Admin Dashboard</h1>
+            <h1> Admin Dashboard</h1>
             <p>Welcome, <?= htmlspecialchars($_SESSION['name']) ?>!</p>
         </div>
 
@@ -65,25 +65,25 @@ $closed_groups = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_groups
             </div>
         </div>
 
-        <h2 style="margin: 30px 0 20px; color: #2c3e50;">⚙️ Admin Actions</h2>
+        <h2 style="margin: 30px 0 20px; color: #2c3e50;">Admin Actions</h2>
         <div class="action-buttons">
             <a href="manage-users.php" class="action-btn">
-                <div class="icon">👥</div>
+                <div class="icon"></div>
                 <h4>Manage Users</h4>
                 <p>View, edit, delete users</p>
             </a>
             <a href="manage-groups.php" class="action-btn">
-                <div class="icon">📚</div>
+                <div class="icon"></div>
                 <h4>Manage Groups</h4>
                 <p>Monitor study groups</p>
             </a>
             <a href="reports.php" class="action-btn">
-                <div class="icon">📊</div>
+                <div class="icon"></div>
                 <h4>Reports</h4>
                 <p>View statistics</p>
             </a>
             <a href="../user/find-groups.php" class="action-btn">
-                <div class="icon">🔍</div>
+                <div class="icon"></div>
                 <h4>Browse as User</h4>
                 <p>View the site</p>
             </a>

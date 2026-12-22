@@ -29,7 +29,7 @@ $groups = mysqli_query($conn, "SELECT g.*, s.subject_name, u.name as creator_nam
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder</a>
+            <a href="../index.php" class="logo"> Group Study Finder</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="find-groups.php">Find Groups</a></li>
@@ -41,13 +41,13 @@ $groups = mysqli_query($conn, "SELECT g.*, s.subject_name, u.name as creator_nam
 
     <div class="dashboard-container">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-            <h2 style="color: #2c3e50;">📚 My Study Groups</h2>
-            <a href="create-group.php" class="btn-create">➕ Create New Group</a>
+            <h2 style="color: #2c3e50;"> My Study Groups</h2>
+            <a href="create-group.php" class="btn-create"> Create New Group</a>
         </div>
 
         <?php if (mysqli_num_rows($groups) == 0): ?>
             <div class="form-box" style="text-align: center;">
-                <h3>😔 You haven't joined any groups yet!</h3>
+                <h3> You haven't joined any groups yet!</h3>
                 <p style="margin: 15px 0;"><a href="find-groups.php" class="btn-view">Find Groups to Join</a></p>
                 <p>or <a href="create-group.php" class="btn-create">Create Your Own Group</a></p>
             </div>
@@ -61,10 +61,10 @@ $groups = mysqli_query($conn, "SELECT g.*, s.subject_name, u.name as creator_nam
                         <?php else: ?>
                             <span class="badge" style="background: #3498db; color: white;">Member</span>
                         <?php endif; ?>
-                        <p class="group-info">📘 <strong>Subject:</strong> <?= htmlspecialchars($g['subject_name']) ?></p>
-                        <p class="group-info">📍 <strong>Location:</strong> <?= htmlspecialchars($g['location']) ?></p>
-                        <p class="group-info">👥 <strong>Members:</strong> <?= $g['member_count'] ?> / <?= $g['max_members'] ?></p>
-                        <p class="group-info">👤 <strong>Created by:</strong> <?= htmlspecialchars($g['creator_name']) ?></p>
+                        <p class="group-info"> <strong>Subject:</strong> <?= htmlspecialchars($g['subject_name']) ?></p>
+                        <p class="group-info"> <strong>Location:</strong> <?= htmlspecialchars($g['location']) ?></p>
+                        <p class="group-info"> <strong>Members:</strong> <?= $g['member_count'] ?> / <?= $g['max_members'] ?></p>
+                        <p class="group-info"> <strong>Created by:</strong> <?= htmlspecialchars($g['creator_name']) ?></p>
                         <div style="margin-top: 15px;">
                             <a href="group-details.php?id=<?= $g['id'] ?>" class="btn-view">View Details</a>
                             <?php if ($g['role'] == 'creator'): ?>

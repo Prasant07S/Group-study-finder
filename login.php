@@ -23,7 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
         exit();
     } else {
-        $error = "❌ Invalid email or password!";
+        $error = " Invalid email or password!";
     }
 }
 ?>
@@ -38,13 +38,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </head>
 <body class="auth-body">
     <div class="form-box">
-        <h2>🔐 Welcome Back!</h2>
+        <h2> Welcome Back!</h2>
         <p class="subtitle">Login to continue your study journey</p>
         
         <form method="POST" action="">
-            <input type="email" name="email" placeholder="📧 Email Address" required>
-            <input type="password" name="password" placeholder="🔒 Password" required>
-            <button type="submit">🚀 Login</button>
+            <input type="email" name="email" placeholder=" Email Address" required>
+            <input type="password" name="password" placeholder=" Password" required>
+            <button type="submit"> Login</button>
         </form>
 
         <?php if($error) echo "<p class='error-msg'>$error</p>"; ?>

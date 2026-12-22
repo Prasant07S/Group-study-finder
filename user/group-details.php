@@ -26,7 +26,7 @@ if (isset($_GET['leave']) && $_GET['leave'] == '1') {
         header("Location: my-groups.php");
         exit();
     } else {
-        $error = "❌ Creators cannot leave. Delete the group from admin or transfer ownership.";
+        $error = " Creators cannot leave. Delete the group from admin or transfer ownership.";
     }
 }
 
@@ -35,11 +35,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['rating'])) {
     $rating  = intval($_POST['rating']);
     $comment = mysqli_real_escape_string($conn, $_POST['comment'] ?? '');
     if ($rating < 1 || $rating > 5) {
-        $error = "❌ Rating must be between 1 and 5.";
+        $error = " Rating must be between 1 and 5.";
     } else {
         $is_mem = mysqli_num_rows(mysqli_query($conn, "SELECT id FROM group_members WHERE group_id = $group_id AND user_id = $user_id")) > 0;
         if (!$is_mem) {
-            $error = "❌ Only members can review this group.";
+            $error = "Only members can review this group.";
         } else {
             $exists = mysqli_num_rows(mysqli_query($conn, "SELECT id FROM reviews WHERE group_id = $group_id AND user_id = $user_id")) > 0;
             if ($exists) {
@@ -48,9 +48,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['rating'])) {
                 $sql = "INSERT INTO reviews (group_id, user_id, rating, comment) VALUES ($group_id, $user_id, $rating, '$comment')";
             }
             if (mysqli_query($conn, $sql)) {
-                $success = "✅ Review saved!";
+                $success = " Review saved!";
             } else {
-                $error = "❌ Error: " . mysqli_error($conn);
+                $error = " Error: " . mysqli_error($conn);
             }
         }
     }

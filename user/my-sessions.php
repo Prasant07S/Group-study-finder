@@ -36,7 +36,7 @@ $past = mysqli_query($conn, "SELECT ss.*, sg.group_name FROM study_sessions ss
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder</a>
+            <a href="../index.php" class="logo"> Group Study Finder</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="my-groups.php">My Groups</a></li>
@@ -48,11 +48,11 @@ $past = mysqli_query($conn, "SELECT ss.*, sg.group_name FROM study_sessions ss
 
     <div class="dashboard-container">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-            <h2 style="color: #2c3e50;">📅 My Study Sessions</h2>
-            <a href="schedule.php" class="btn-create">➕ Schedule New</a>
+            <h2 style="color: #2c3e50;"> My Study Sessions</h2>
+            <a href="schedule.php" class="btn-create"> Schedule New</a>
         </div>
 
-        <h3 style="color: #27ae60; margin: 20px 0 10px;">🟢 Upcoming Sessions</h3>
+        <h3 style="color: #27ae60; margin: 20px 0 10px;"> Upcoming Sessions</h3>
         <?php if (mysqli_num_rows($upcoming) == 0): ?>
             <p style="color: #7f8c8d; padding: 20px; background: white; border-radius: 8px;">No upcoming sessions. <a href="schedule.php">Schedule one now!</a></p>
         <?php else: ?>
@@ -82,7 +82,7 @@ $past = mysqli_query($conn, "SELECT ss.*, sg.group_name FROM study_sessions ss
             </table>
         <?php endif; ?>
 
-        <h3 style="color: #95a5a6; margin: 30px 0 10px;">⚪ Past Sessions</h3>
+        <h3 style="color: #95a5a6; margin: 30px 0 10px;"> Past Sessions</h3>
         <?php if (mysqli_num_rows($past) == 0): ?>
             <p style="color: #7f8c8d; padding: 20px; background: white; border-radius: 8px;">No past sessions yet.</p>
         <?php else: ?>

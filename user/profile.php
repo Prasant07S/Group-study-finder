@@ -25,7 +25,7 @@ $sessions = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_sessions WH
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder</a>
+            <a href="../index.php" class="logo"> Group Study Finder</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="my-groups.php">My Groups</a></li>
@@ -70,7 +70,7 @@ $sessions = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_sessions WH
             </table>
 
             <div style="text-align: center; margin-top: 25px;">
-                <a href="edit-profile.php" class="btn-create" style="padding: 12px 30px;">✏️ Edit Profile</a>
+                <a href="edit-profile.php" class="btn-create" style="padding: 12px 30px;">Edit Profile</a>
             </div>
         </div>
     </div>

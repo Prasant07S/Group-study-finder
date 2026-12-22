@@ -29,7 +29,7 @@ $total_groups = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_groups 
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder</a>
+            <a href="../index.php" class="logo">Group Study Finder</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="find-groups.php">Find Groups</a></li>
@@ -43,7 +43,7 @@ $total_groups = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_groups 
 
     <div class="dashboard-container">
         <div class="welcome-banner">
-            <h1>👋 Welcome back, <?= htmlspecialchars($user['name']) ?>!</h1>
+            <h1>Welcome back, <?= htmlspecialchars($user['name']) ?>!</h1>
             <p>Semester <?= $user['semester'] ?> | <?= htmlspecialchars($user['email']) ?></p>
         </div>
 
@@ -69,24 +69,20 @@ $total_groups = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM study_groups 
         <h2 style="margin: 30px 0 20px; color: #2c3e50;">Quick Actions</h2>
         <div class="action-buttons">
             <a href="create-group.php" class="action-btn">
-                <div class="icon">➕</div>
                 <h4>Create Study Group</h4>
                 <p>Start a new group</p>
             </a>
             <a href="find-groups.php" class="action-btn">
-                <div class="icon">🔍</div>
                 <h4>Find Groups</h4>
                 <p>Browse available groups</p>
             </a>
             <a href="schedule.php" class="action-btn">
-                <div class="icon">📅</div>
                 <h4>Schedule Session</h4>
                 <p>Plan a study session</p>
             </a>
             <a href="profile.php" class="action-btn">
-                <div class="icon">👤</div>
                 <h4>My Profile</h4>
-                <p>View & edit profile</p>
+                <p>View and edit profile</p>
             </a>
         </div>
     </div>

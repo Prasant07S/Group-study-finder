@@ -9,7 +9,6 @@ if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'admin') {
 // Delete user
 if (isset($_GET['delete'])) {
     $id = intval($_GET['delete']);
-    // Only delete students; cascade memberships/sessions/reviews via FK or manual cleanup
     mysqli_query($conn, "DELETE FROM reviews WHERE user_id = $id");
     mysqli_query($conn, "DELETE FROM study_sessions WHERE created_by = $id");
     mysqli_query($conn, "DELETE FROM group_members WHERE user_id = $id");
@@ -31,7 +30,7 @@ $users = mysqli_query($conn, "SELECT * FROM users WHERE role = 'student' ORDER B
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder (Admin)</a>
+            <a href="../index.php" class="logo"> Group Study Finder (Admin)</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="manage-users.php">Users</a></li>
@@ -42,7 +41,7 @@ $users = mysqli_query($conn, "SELECT * FROM users WHERE role = 'student' ORDER B
     </nav>
 
     <div class="dashboard-container">
-        <h2 style="color: #2c3e50; margin-bottom: 20px;">👥 Manage Users</h2>
+        <h2 style="color: #2c3e50; margin-bottom: 20px;">Manage Users</h2>
 
         <table class="data-table">
             <thead>

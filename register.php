@@ -16,14 +16,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $result = mysqli_query($conn, $check);
 
     if (mysqli_num_rows($result) > 0) {
-        $error = "❌ Email already registered!";
+        $error = " Email already registered!";
     } else {
         $sql = "INSERT INTO users (name, email, password, semester, phone, bio) 
                 VALUES ('$name', '$email', '$password', $semester, '$phone', '$bio')";
         if (mysqli_query($conn, $sql)) {
-            $success = "✅ Registration successful! You can now login.";
+            $success = " Registration successful! You can now login.";
         } else {
-            $error = "❌ Error: " . mysqli_error($conn);
+            $error = " Error: " . mysqli_error($conn);
         }
     }
 }
@@ -39,23 +39,23 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </head>
 <body class="auth-body">
     <div class="form-box">
-        <h2>📚 Create Your Account</h2>
+        <h2> Create Your Account</h2>
         <p class="subtitle">Join the study community today!</p>
         
         <form method="POST" action="">
-            <input type="text" name="name" placeholder="👤 Full Name" required>
-            <input type="email" name="email" placeholder="📧 Email Address" required>
-            <input type="password" name="password" placeholder="🔒 Password (min 6 chars)" required minlength="6">
+            <input type="text" name="name" placeholder=" Full Name" required>
+            <input type="email" name="email" placeholder=" Email Address" required>
+            <input type="password" name="password" placeholder=" Password (min 6 chars)" required minlength="6">
             
             <select name="semester" required>
-                <option value="">📘 Select Semester</option>
+                <option value=""> Select Semester</option>
                 <?php for($i=1; $i<=8; $i++) echo "<option value='$i'>Semester $i</option>"; ?>
             </select>
             
-            <input type="text" name="phone" placeholder="📱 Phone Number">
-            <textarea name="bio" placeholder="✍️ Short Bio (your interests, goals...)" rows="3"></textarea>
+            <input type="text" name="phone" placeholder=" Phone Number">
+            <textarea name="bio" placeholder=" Short Bio (your interests, goals...)" rows="3"></textarea>
             
-            <button type="submit">🚀 Register</button>
+            <button type="submit"> Register</button>
         </form>
 
         <?php if($success) echo "<p class='success-msg'>$success</p>"; ?>

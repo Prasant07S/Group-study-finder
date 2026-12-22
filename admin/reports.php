@@ -6,7 +6,6 @@ if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'admin') {
     exit();
 }
 
-// Detailed reports
 $reports = [
     'users_by_semester' => mysqli_query($conn, "SELECT semester, COUNT(*) as count FROM users WHERE role='student' GROUP BY semester"),
     'groups_by_subject' => mysqli_query($conn, "SELECT s.subject_name, COUNT(g.id) as count FROM subjects s LEFT JOIN study_groups g ON s.id = g.subject_id GROUP BY s.id"),
@@ -25,7 +24,7 @@ $reports = [
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="../index.php" class="logo">📚 Group Study Finder (Admin)</a>
+            <a href="../index.php" class="logo"> Group Study Finder (Admin)</a>
             <ul class="nav-links">
                 <li><a href="dashboard.php">Dashboard</a></li>
                 <li><a href="reports.php">Reports</a></li>
@@ -35,9 +34,9 @@ $reports = [
     </nav>
 
     <div class="dashboard-container">
-        <h2 style="color: #2c3e50; margin-bottom: 20px;">📊 System Reports</h2>
+        <h2 style="color: #2c3e50; margin-bottom: 20px;"> System Reports</h2>
 
-        <h3 style="margin: 20px 0 10px;">👥 Users by Semester</h3>
+        <h3 style="margin: 20px 0 10px;">Users by Semester</h3>
         <table class="data-table">
             <thead><tr><th>Semester</th><th>Total Students</th></tr></thead>
             <tbody>
@@ -47,7 +46,7 @@ $reports = [
             </tbody>
         </table>
 
-        <h3 style="margin: 30px 0 10px;">📚 Groups by Subject</h3>
+        <h3 style="margin: 30px 0 10px;"> Groups by Subject</h3>
         <table class="data-table">
             <thead><tr><th>Subject</th><th>Total Groups</th></tr></thead>
             <tbody>
@@ -57,7 +56,7 @@ $reports = [
             </tbody>
         </table>
 
-        <h3 style="margin: 30px 0 10px;">🏆 Top Group Creators</h3>
+        <h3 style="margin: 30px 0 10px;"> Top Group Creators</h3>
         <table class="data-table">
             <thead><tr><th>Name</th><th>Groups Created</th></tr></thead>
             <tbody>
@@ -67,7 +66,7 @@ $reports = [
             </tbody>
         </table>
 
-        <h3 style="margin: 30px 0 10px;">📅 Recent Sessions</h3>
+        <h3 style="margin: 30px 0 10px;"> Recent Sessions</h3>
         <table class="data-table">
             <thead><tr><th>Group</th><th>Topic</th><th>Date</th><th>Created By</th></tr></thead>
             <tbody>

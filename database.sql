@@ -110,8 +110,8 @@ CREATE TABLE IF NOT EXISTS reviews (
 INSERT INTO users (name, email, password, role, semester, phone, bio) VALUES
 ('System Admin', 'admin@gsf.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'admin', NULL, NULL, 'System administrator'),
 ('Prasant Kafle', 'prasant@gmail.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'student', 4, '9800000001', 'BCA student interested in web development'),
-('Ram Sharma', 'ram@gmail.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'student', 4, '9800000002', 'Loves database and networking'),
-('Sita Thapa', 'sita@gmail.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'student', 3, '9800000003', 'Focus on programming fundamentals'),
+('Ritunjay Adhakari', 'ritunjay@gmail.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'student', 4, '9800000002', 'Loves database and networking'),
+('Sishir Kafle', 'sishir@gmail.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'student', 3, '9800000003', 'Focus on programming fundamentals'),
 ('Hari Poudel', 'hari@gmail.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'student', 5, '9800000004', 'Interested in software engineering'),
 ('Gita Adhikari', 'gita@gmail.com', '$2y$10$dxc2FbstA/LGbohGMvjhKOZw5EBVz4/.5kwciP0SeCKbbhAro17fW', 'student', 4, '9800000005', 'Passionate about UI/UX and frontend');
 
