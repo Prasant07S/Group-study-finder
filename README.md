@@ -1,234 +1,296 @@
-# 📚 Group Study Finder System
+# Group Study Finder System
 
-A web-based application designed to help students find study partners, create study groups, and schedule collaborative study sessions for better academic performance.
+\<p align="center">
+&#x20; \<strong>Find Your Study Partners. Build Groups. Learn Together.\</strong>
+\</p>
 
-![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+\<p align="center">
+&#x20; A web-based platform designed to help students connect, collaborate, and make learning more effective through organized study groups.
+\</p>
 
----
-
-## 🎯 Project Overview
-
-**Group Study Finder** is a BCA 4th Semester Project developed at **Lumbini City College**, affiliated with **Tribhuvan University (TU), Nepal**. 
-
-The system enables students to:
-- 🔍 Find study partners based on subject, semester, and location
-- ➕ Create and join study groups (online/offline)
-- 📅 Schedule study sessions with date, time, and topic
-- 👤 Manage profiles with semester and bio information
-- ⭐ Browse group members
-- 👨‍💼 Admin panel for system management
+\<p align="center">
+&#x20; ![PHP]\([https://img.shields.io/badge/PHP-8.x-777BB4?logo=php&logoColor=white](https://img.shields.io/badge/PHP-8.x-777BB4?logo=php\&logoColor=white))
+&#x20; ![MySQL]\([https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql\&logoColor=white))
+&#x20; ![HTML5]\([https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?logo=html5\&logoColor=white))
+&#x20; ![CSS3]\([https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?logo=css3\&logoColor=white))
+&#x20; ![JavaScript]\([https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript\&logoColor=black))
+\</p>
 
 ---
 
-## ✨ Features
+## 1. About the Project
 
-### 👤 User Features
-- ✅ User registration & secure login (password hashing with bcrypt)
-- ✅ Profile management with bio, semester, and contact info
-- ✅ Create study groups with custom settings
-- ✅ Search & filter groups by subject, keyword, and type
-- ✅ Join/leave study groups
-- ✅ Schedule study sessions (date, time, location, topic, duration)
-- ✅ View upcoming and past sessions
-- ✅ Browse group members
+**Group Study Finder System** is a web-based application developed to help students find study partners and organize collaborative learning sessions.
 
-### 👨‍💼 Admin Features
-- ✅ Admin dashboard with statistics
-- ✅ Manage users (view/delete)
-- ✅ Manage groups (open/close/delete)
-- ✅ View system reports and analytics
-- ✅ User & group statistics
+Students can create study groups, explore available groups, connect with other learners, and schedule study sessions based on their academic interests.
 
----
+This project was developed as part of the **BCA 4th Semester Project I (CAPJ256)** at Lumbini City College, affiliated with Tribhuvan University (TU), Nepal.
 
-## 🛠️ Technology Stack
+### Project Objectives
 
-| Category | Technology |
-|----------|-----------|
-| **Frontend** | HTML5, CSS3, JavaScript |
-| **Backend** | PHP 8.x |
-| **Database** | MySQL 8.x |
-| **Web Server** | XAMPP (Apache) |
-| **Code Editor** | VS Code |
-| **Version Control** | Git & GitHub |
-| **CASE Tools** | Draw.io, StarUML |
+- Make it easier for students to find compatible study partners.
+- Encourage collaborative learning and knowledge sharing.
+- Provide a centralized platform for managing study groups.
+- Simplify the organization and scheduling of study sessions.
+- Improve student interaction through technology.
 
----
+## 2. Key Features
 
-## 📂 Project Structure
+### Student Features
 
+- **User Registration and Login:** Account registration and authentication.
+- **Student Profile:** Manage personal information, semester, bio, and contact details.
+- **Find Study Groups:** Discover groups based on subjects and keywords.
+- **Create Study Groups:** Start new groups for collaborative learning.
+- **Join and Leave Groups:** Manage group participation.
+- **Study Sessions:** Schedule sessions with dates, times, locations, topics, and duration.
+- **My Groups:** View and manage joined groups.
+- **Session Management:** View upcoming and previous study sessions.
+- **Group Members:** Explore other members of study groups.
 
----
+### Admin Features
 
-## 🗄️ Database Schema
+- **Admin Dashboard:** View system statistics and platform activity.
+- **User Management:** View and manage registered students.
+- **Group Management:** Monitor, open, close, and manage study groups.
+- **Reports and Analytics:** Access an overview of system information.
 
-The system uses **6 main tables**:
+## 3. Technology Stack
 
-1. **users** - Student & admin accounts
-2. **subjects** - Available subjects by semester
-3. **study_groups** - Study group information
-4. **group_members** - Membership records (many-to-many)
-5. **study_sessions** - Scheduled study sessions
-6. **reviews** - Group reviews & ratings
+| Category            | Technology              |
+| ------------------- | ----------------------- |
+| Frontend            | HTML5, CSS3, JavaScript |
+| Backend             | PHP 8.x                 |
+| Database            | MySQL 8.x               |
+| Local Server        | XAMPP (Apache)          |
+| Code Editor         | Visual Studio Code      |
+| Version Control     | Git and GitHub          |
+| Design and Modeling | Draw\.io, StarUML       |
 
-### Entity Relationship:
+## 4. Project Structure
 
----
+```text
+Group-study-finder/
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── manage-groups.php
+│   ├── manage-users.php
+│   └── reports.php
+│
+├── assets/
+│   ├── css/
+│   └── js/
+│
+├── includes/
+│
+├── user/
+│   ├── dashboard.php
+│   ├── find-groups.php
+│   ├── my-groups.php
+│   ├── my-sessions.php
+│   ├── profile.php
+│   └── schedule.php
+│
+├── database.sql
+├── db.php
+├── index.php
+├── login.php
+├── logout.php
+├── register.php
+├── reset.php
+└── README.md
+```
 
-## 🚀 Installation & Setup
+## 5. Database Design
+
+The system uses a MySQL database named `group_study_finder`.
+
+It contains six main tables:
+
+| Table            | Description                                |
+| ---------------- | ------------------------------------------ |
+| `users`          | Stores student and administrator accounts. |
+| `subjects`       | Stores available academic subjects.        |
+| `study_groups`   | Stores study group information.            |
+| `group_members`  | Manages student membership in groups.      |
+| `study_sessions` | Stores scheduled study sessions.           |
+| `reviews`        | Stores group-related reviews.              |
+
+### Entity Relationships
+
+- A user can create multiple study groups.
+- Users and study groups have a many-to-many relationship through `group_members`.
+- A study group can have multiple study sessions.
+- Users can participate in multiple study sessions.
+- Reviews are stored in the `reviews` table.
+
+For the complete database structure and sample records, refer to [`database.sql`](database.sql).
+
+## 6. Installation and Setup
+
+Follow these steps to run the project locally.
 
 ### Prerequisites
-- XAMPP (or any PHP/MySQL server)
-- Web browser (Chrome, Firefox, Edge)
 
-### Steps to Install
+- XAMPP
+- Web browser (Chrome, Firefox, Edge, etc.)
+- Code editor (Visual Studio Code recommended)
+- Git (optional)
 
-**1. Install XAMPP**
-- Download from: https://www.apachefriends.org/
-- Install with default settings
+### Step 1: Clone the Repository
 
-**2. Copy Project Files**
-- Copy `group-study-finder` folder to `C:\xampp\htdocs\`
+```bash
+git clone https://github.com/Prasant07S/Group-study-finder.git
+```
 
-**3. Start XAMPP Services**
-- Open XAMPP Control Panel
-- Start **Apache** ✅
-- Start **MySQL** ✅
+Alternatively, download the repository as a ZIP file from GitHub.
 
-**4. Create Database**
-- Open browser → http://localhost/phpmyadmin
-- Click **Import** (or **SQL** tab)
-- Import the file `database.sql` from this project folder
-- Confirm database `group_study_finder` and all 6 tables were created
+### Step 2: Move the Project
 
-**5. Access Application**
-- Open: http://localhost/Group-study-finder-fixed/
-  (use the folder name you placed under `htdocs`)
+Copy the project folder into your XAMPP `htdocs` directory:
 
----
+```text
+C:\xampp\htdocs\Group-study-finder
+```
 
-## 👤 Default Credentials
+### Step 3: Start XAMPP
 
-| Role    | Email             | Password |
-|---------|-------------------|----------|
-| Admin   | admin@gsf.com     | admin123 |
-| Student | prasant@gmail.com | admin123 |
+Open XAMPP Control Panel and start:
 
-> ⚠️ **Important:** Change these passwords after first login. Delete or protect `reset.php` in production.
+- Apache
+- MySQL
 
----
+### Step 4: Import the Database
 
-## 🧪 Testing
+1. Open `http://localhost/phpmyadmin/`.
+2. Select the **Import** option.
+3. Choose the `database.sql` file from the project.
+4. Click **Import** or **Go**.
+5. Confirm that the `group_study_finder` database has been created.
+6. Verify that all six tables are available.
 
-The project includes comprehensive testing:
+### Step 5: Run the Application
 
-### ✅ Unit Testing
-- Registration validation
-- Login authentication
-- Group creation
-- Group joining
-- Session scheduling
+Open your browser and visit:
 
-### ✅ System Testing
-- Complete user journey
-- Multiple users in same group
-- SQL injection prevention
-- XSS attack prevention
-- Cross-browser compatibility
-- Mobile responsiveness
+```text
+http://localhost/Group-study-finder/
+```
 
----
+The application should now be running locally.
 
-## 🔒 Security Features
+## 7. Demo Login Credentials
 
-- ✅ Password hashing using PHP's `password_hash()` (bcrypt)
-- ✅ Password verification using `password_verify()`
-- ✅ SQL injection prevention using `mysqli_real_escape_string()`
-- ✅ XSS prevention using `htmlspecialchars()`
-- ✅ Session-based authentication
-- ✅ Role-based access control (Admin/Student)
+Use the following accounts to explore the application:
 
----
+| Role    | Email                                          | Password |
+| ------- | ---------------------------------------------- | -------- |
+| Admin   | [admin@gsf.com](mailto\:admin@gsf.com)         | admin123 |
+| Student | [prasant@gmail.com](mailto\:prasant@gmail.com) | admin123 |
 
-## 📖 Documentation
+**Security Notice:** These are demonstration credentials. Change them before using the system beyond local testing. Do not expose real credentials or leave development reset scripts publicly accessible.
 
-Complete project report is available following **TU BCA Project I (CACS256)** guidelines with **IEEE referencing standard**.
+## 8. Testing
 
-### Report Structure:
-1. **Chapter 1:** Introduction
-2. **Chapter 2:** Background Study & Literature Review
-3. **Chapter 3:** System Analysis & Design
-4. **Chapter 4:** Implementation and Testing
-5. **Chapter 5:** Conclusion and Future Recommendations
+The application was tested locally using XAMPP.
 
----
+The main functional areas tested include:
 
-## 🎓 Academic Information
+- User registration and login.
+- Student dashboard access.
+- Study group creation and browsing.
+- Joining and leaving study groups.
+- Study session scheduling.
+- Admin dashboard access.
+- User and group management.
 
-| Detail | Information |
-|--------|------------|
-| **Course** | BCA 4th Semester Project I (CACS256) |
-| **Institution** | Lumbini City College |
-| **University** | Tribhuvan University (TU) |
-| **Faculty** | Humanities and Social Sciences |
-| **Year** | 2026 |
-| **Location** | Tilottama, Nepal |
+Additional security, browser compatibility, and responsive-design testing should be performed before production deployment.
 
----
+## 9. Security Considerations
 
-## 👨‍💻 Developer
+The project includes security-related mechanisms such as:
+
+- Password hashing using PHP password functions.
+- Password verification during authentication.
+- Session-based authentication.
+- Role-based access restrictions.
+- Input handling and output escaping.
+
+Further security review, including prepared SQL statements, authorization checks, and validation of user-generated content, is recommended before production deployment.
+
+## 10. Project Documentation
+
+This project was developed following the academic requirements of:
+
+- **Program:** Bachelor of Computer Applications (BCA)
+- **Semester:** Fourth Semester
+- **Project:** Project I
+- **Course Code:** CAPJ256
+- **College:** Lumbini City College
+- **University:** Tribhuvan University (TU)
+- **Faculty:** Faculty of Humanities and Social Sciences
+- **Academic Year:** 2026
+- **Location:** Tilottama, Nepal
+
+The project report covers the following areas:
+
+1. Introduction
+2. Background and Literature Review
+3. System Analysis and Design
+4. Implementation and Testing
+5. Conclusion and Future Recommendations
+
+## 11. Future Enhancements
+
+The project can be expanded with additional features in future versions:
+
+- Dedicated Android and iOS applications.
+- Real-time group chat.
+- Integrated video conferencing.
+- AI-powered study group recommendations.
+- Push notifications and email alerts.
+- Advanced analytics and reporting.
+- Nepali and English language support.
+- Student profile pictures.
+
+## 12. Developer
 
 **Prasant Kafle**
-- 🎓 BCA Student, Lumbini City College
-- 📍 Tilottama, Nepal
-- 📧 Email: prasantkafle07@gmail.com
-- 🔗 GitHub: [@Prasant07S](https://github.com/Prasant07S)
+
+BCA Student | Lumbini City College | Tribhuvan University
+
+Location: Tilottama, Nepal
+
+Email: [prasantkafle07@gmail.com](mailto\:prasantkafle07@gmail.com)
+
+GitHub: [@Prasant07S](https://github.com/Prasant07S)
+
+## 13. Acknowledgements
+
+I would like to express my sincere gratitude to:
+
+- Tribhuvan University for providing the academic framework.
+- Lumbini City College for the learning environment and support.
+- My project supervisor and faculty members for their guidance.
+- My classmates and friends for their suggestions and encouragement.
+- The open-source community for the tools and technologies used in this project.
+
+## 14. License
+
+This project was developed for academic purposes as part of the BCA curriculum.
+
+Please contact the developer before redistributing or using this project commercially.
+
+## 15. Support and Feedback
+
+Found a bug or have an idea to improve the system?
+
+- **Email:** [prasantkafle07@gmail.com](mailto\:prasantkafle07@gmail.com)
+- **GitHub Issues:** [Report an issue](https://github.com/Prasant07S/Group-study-finder/issues)
 
 ---
 
-## 🙏 Acknowledgements
+\<p align="center">   \<strong>If you find this project interesting, consider giving it a star on GitHub.\</strong> \</p>
 
-- **Tribhuvan University**, Faculty of Humanities and Social Sciences
-- **Lumbini City College**, Tilottama, Nepal
-- Project Supervisor and Faculty Members
-- Classmates and friends for their support
-- Open-source community for tools and resources
-
----
-
-## 🔮 Future Enhancements
-
-The system can be enhanced with:
-- 📱 Mobile application (Android/iOS)
-- 💬 Real-time chat using WebSockets
-- 📹 Video conferencing integration
-- 🤖 AI-based study partner recommendations
-- 🔔 Push notifications for sessions
-- 📊 Advanced analytics dashboard
-- 🌐 Multi-language support (Nepali/English)
-- 📧 Email notifications
-- 🎨 Profile picture upload
-
----
-
-## 📄 License
-
-This project is created for academic purposes as part of the BCA curriculum at Tribhuvan University. All rights reserved by the developer.
-
----
-
-## 📞 Support
-
-For any queries or issues:
-- 📧 Email: prasantkafle07@gmail.com
-- 🐛 Issues: [GitHub Issues](https://github.com/Prasant07S/group-study-finder/issues)
-
----
-
-⭐ **If you find this project useful, please give it a star on GitHub!**
-
-Made with ❤️ by Prasant Kafle | BCA 4th Semester | TU
+\<p align="center">   Made with dedication by \<strong>Prasant Kafle\</strong>   \<br>   BCA 4th Semester | Tribhuvan University   \<br>   \<em>Learn Together. Grow Together.\</em> \</p>
